@@ -9,6 +9,5 @@ Key Features:
 3. Enemies/Combat - Enemies will fight the player and try to stop them from making it through the maze. They will damage the player but can also be killed.
 4. Pickups and weapons around the maze - Drops around the maze that can give the player health and also better weapons to make the player stronger.
 5. Keys - Keys can be used to open up parts of the maze that was inaccessible to the player originally. They can be found around the map.
-6. Different levels of difficulty - We can make different maps that can be more challenging to the player. Alternatively, we can make the enemies stronger.
-7. Pause - Because the game is timed, the player should be allowed to pause the game with everything around being halted.
+6. Pause - Because the game is timed, the player should be allowed to pause the game with everything around being halted.
 
