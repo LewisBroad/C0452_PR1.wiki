@@ -7,7 +7,7 @@ A maze game where inside are enemies that you can fight and die to. You would ne
 ## User Requirements
 1. The player can move the around in four directions.
 2. The player can pick up items and store them
-3. If the player collides with an enemy or a projectile, they will take damage. Too much damage will cause them to die.
+3. If the player collides with an enemy or a projectile, they will take damage. Too much damage will cause them to die. Their health will be displayed on the screen.
 4. The player can use keys to open doors in the maze
 5. The player will be able to pause the game with all elements freezing.
 6. The player can end the game by reaching the end.
