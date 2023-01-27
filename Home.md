@@ -24,7 +24,7 @@ A shooter game where enemies are trying to get to you and kill you. You would ne
 
 
 
-##Issue List:
+## Issue List:
 1. Character won't move down. FIXED: it wasn't allowed to go below a certain height. Parameters were changed.
 2. Bullets won't show. FIXED: Parameters for the bullet despawning were incorrect and too small.
 
