@@ -21,3 +21,10 @@ A shooter game where enemies are trying to get to you and kill you. You would ne
 5. Weapons - Better weapons that can drop to make the player stronger
 6. Pause - Because the game is timed, the player should be allowed to pause the game with everything around being halted.
 
+
+
+
+##Issue List:
+1. Character won't move down. FIXED: it wasn't allowed to go below a certain height. Parameters were changed.
+2. Bullets won't show. FIXED: Parameters for the bullet despawning were incorrect and too small.
+
